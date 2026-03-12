@@ -1,16 +1,22 @@
-# React + Vite
+# Blog Viewer Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React-based blog interface that fetches blog post data from a mock data file and displays it on the user interface. The project is designed to practice frontend development concepts such as component-based architecture and dynamic rendering.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Fetch blog data from a mock data source
+Display blog posts dynamically
+Component-based React structure
+Responsive user interface
+Fast rendering using React
 
-## React Compiler
+## Technologies Used 
+React.js
+JavaScript (ES6)
+HTML5
+CSS3
+Bootstrap
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Imporvements in Future: Add the Signup and Login features
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
